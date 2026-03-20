@@ -1,0 +1,8 @@
+{
+  "course_url": "https://ek.whu.edu.cn/ldsjkc/ldsjkc/search?xz=&rq=&zt=&px=zxfb&bmzt=&rqDay=&calRq=&limit=10&page=1&totalPages=0&total=0&loading=true",
+  "course_home_url": "https://ek.whu.edu.cn/ldsjkc/?855049=1&ticket=ST-6426276-KXoFatvnkgfYxIun2US91773459227232-hbvd-cas#/",
+  "check_interval": 180,
+  "cookie_file": "cookies.json",
+  "cache_expiry": 60,
+  "notification_timeout": 5
+}

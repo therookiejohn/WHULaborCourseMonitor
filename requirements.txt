@@ -1,0 +1,5 @@
+# 项目依赖库
+requests
+plyer
+selenium
+webdriver-manager
